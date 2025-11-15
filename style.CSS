@@ -351,7 +351,7 @@ footer span{
     font-size: 18px;
     line-height: 25px;
 }
-@media (min-width: 350px) and (max-width: 750px) {      /* Iphone 14 Pro Max الميديا دي معموله مخصوص للهواتف العريضه زي  */
+@media (min-width: 350px) and (max-width: 950px) {      /* Iphone 14 Pro Max الميديا دي معموله مخصوص للهواتف العريضه زي  */
     .nav{flex-direction: column; }
     .his-bot .lif{display: none;}
     .off-bot{flex-direction: column;}
@@ -385,3 +385,4 @@ footer span{
     footer p{font-size: 13px;}
 
 } 
+

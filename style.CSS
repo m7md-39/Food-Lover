@@ -1,0 +1,386 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: "Quicksand", sans-serif;
+    font-size: larger;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+ul{
+    list-style: none;
+}
+.container{
+    width: 80%;
+    margin: auto;
+}
+.nav{
+    display: flex;
+    height: 90px;
+    justify-content: space-between;
+    align-items: center;
+}
+nav img{
+    width: 80px;
+}
+nav ul{
+    display: flex;
+    gap: 40px;
+}
+nav ul a{
+    text-decoration: none;
+    color: white;
+}
+header{
+    height: 90vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65),rgba(0, 0, 0, 0.8)), url(images/home_bg.jpg);
+    background-size: cover;
+    color: white;
+    position: relative;
+    z-index: -1;
+}
+header .section{
+    margin-top: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* line-height: 70px; */
+}
+header .section span{
+    color: #e4b95b;
+}
+header .section h1{
+    font-size: 50px;
+}
+header .section h1 span :hover{
+    text-decoration: underline;
+    color: blanchedalmond;
+}
+header .section p{
+    margin-top: 37px;
+}
+header .section a{
+    text-decoration: none;
+    color: white;
+    margin-top: 37px;
+    border: 1px solid rgb(254, 165, 63);
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+#history .his-hid{
+    text-align: center;
+}
+#history .his-hid h2{
+    font-size: 40px;
+    color: #383848;
+    
+}
+#history .his-hid p{
+    font-size: small;
+    color: #9a9a9a;
+}
+#history{
+    padding-top: 55px;
+    padding-bottom: 55px;
+    background-color: #f4f4f4;
+}
+.his-bot{
+    margin-top: 55px;
+    display: flex;
+    justify-content: space-around;
+}
+.his-bot .rig{
+    width: 600px;
+    color: #9a9a9a;
+}
+.his-bot .lif{
+    width: 500px;
+    margin-right: 50px;
+}
+.his-a{
+    border:rgb(56, 56, 72) ;
+    border-radius: 9px;
+    padding: 10px 20px;
+    background-color:#383848
+}
+#offers{
+    background-image:  linear-gradient(rgba(0, 0, 0, 0.001),rgba(0, 0, 0, 0.65)),url(images/offer-background.jpg);
+    height: 107vh;
+    /* padding-top: 40xp;
+    padding-bottom: 40px; */
+}
+#offers .off-cnt{
+    position: relative;
+    top: 32px;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.65),rgba(0, 0, 0, 0.001)),url(images/offer-background.jpg);
+    height: 97vh;
+    /* width: 90%;
+    margin: auto; */
+    padding: 0 30px;
+}
+#offers .off-cnt .off-top{
+    padding-top: 27px;
+    text-align: center;
+    line-height: 55px;
+}
+#offers .off-cnt .off-top h2{
+    font-size: 50px;
+    color:#e4b95b ;
+
+}
+#offers .off-cnt .off-top p{
+    font-size: medium;
+    color: #a7dbff;
+}
+#offers .off-cnt .off-bot{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 90px;
+}
+.off-items{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 425px;
+    color: #a7dbff;
+    
+}
+.items-p{
+    font-size: medium;
+}
+.price{
+    color: #e4b95b;
+    font-size: x-large;
+}
+.price span{
+    font-size: medium;
+    color: rgba(240, 248, 255, 0.418);
+    text-decoration: line-through;
+}
+#menu{
+    height: 225vh;
+    background-color: #f4f2ed;
+}
+#menu .head {
+    height: 300px;
+    text-align: center;
+    padding-top: 105px;
+    line-height: 60px;
+}
+#menu .head h2{
+    font-size: 50px;
+    color: #383848;
+}
+#menu .head p{
+    font-size: medium;
+    color:#383848 ;
+}
+.menu{
+    display: flex;
+    justify-content: space-evenly;
+}
+.menu-item{
+    width: 550px;
+    display: flex;
+    justify-content: space-between;
+}
+.menu-item .item-img img{
+    width: 104px;
+    border-radius: 50%;
+}
+.menu-item .i-c-top{
+    border-bottom: 1px dotted;
+    padding-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+}
+.menu-item .i-c-bot{
+    padding-top: 16px;
+}
+.menu-item h6{
+    font-size: 20px;
+}
+.menu-c{
+    height:1100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+#times{
+    background-image: url(images/daytime_bg.jpeg);
+    background-size: cover;
+    height: 33vh;
+    padding: 0 110px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.t-items{
+    /* line-height: 60px; */
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-around; */
+    align-items: center;
+    color: white;
+}
+.t-items-b{
+    /* line-height: 60px; */
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-around; */
+    align-items: center;
+    color: white;
+}
+.t-items-b img{
+    position: relative;
+    bottom: 20px;
+    margin-bottom: 15px;
+}
+.t-items img{
+    margin-bottom: 30px;
+}
+#gall{
+    text-align: center;
+    font-size: 35px;
+    padding-top: 45px;
+    color: white;
+    background-image: url(images/offer-background.jpg);
+    height: 105vh;
+}
+.g-cont img{
+    width: 350px;
+    height: 250px;
+    border-radius: 20px;
+    margin: 15px;
+    opacity: 0.9;
+    position: relative;
+    z-index: 1;
+}
+.menu-a{
+    padding-top: 20px;
+    text-align: center;
+
+}
+.menu-a a{
+    margin: auto;
+    border:#e4b95b solid 1px;
+    border-radius: 25px;
+    padding: 10px 10px;
+    background-color: #e4b95b;
+}
+footer{
+    background-color: #383848;
+    height: 30px;
+    text-align: center;
+    padding: 5px 0px 0px 0px;
+    color: white;
+    font-size: 15px;
+}
+footer span{
+    color: rgb(247, 44, 247);
+    font-size: 20px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#form{
+    height: 92vh;
+    padding: 120px 0;
+    background-color: #f4f2ed;
+}
+.f-cont{
+    display: flex;
+    justify-content: space-between;
+}
+.f-c-rig{
+    margin-left: 200px;
+}
+.f-c-lif input{
+    background-color: #e3e2dd;
+    color: #75757f;
+    border: 0px;
+    height: 60px;
+    margin-bottom: 20px;
+    width: 450px;
+    border-radius: 7px;
+}
+.f-c-lif textarea{
+    background-color: #e3e2dd;
+    color: #75757f;
+    border: 0px;
+    height: 140px;
+    margin-bottom: 20px;
+    width: 450px;
+    padding-top: 13px;
+    border-radius: 7px;
+}
+.f-c-lif a{
+    border: 0px;
+    background-color: #e4b95b;
+    padding: 5px 20px;
+    border-radius: 15px;
+}
+.f-c-lif{
+    margin-right: 200px;
+}
+.address{
+    margin-bottom: 95px;
+}
+.address h2{
+    color: #383848;
+    font-size: 35px;
+}
+.address p{
+    color: #9fa19f;
+    font-size: 18px;
+    line-height: 25px;
+}
+.work h2{
+    color: #383848;
+    font-size: 35px;
+}
+.work p{
+    color: #9fa19f;
+    font-size: 18px;
+    line-height: 25px;
+}
+@media (min-width: 350px) and (max-width: 520px) {      /* Iphone 14 Pro Max الميديا دي معموله مخصوص للهواتف العريضه زي  */
+    .nav{flex-direction: column; }
+    .his-bot .lif{display: none;}
+    .off-bot{flex-direction: column;}
+    .menu{flex-direction: column;}
+    .f-cont{flex-direction: column;}
+    #times{flex-direction: column;}
+    .menu-item{width: 400px;}
+    .f-c-lif input{width: 410px;}
+    .f-c-lif textarea{width: 410px;}
+    nav ul{gap: 15px;}
+    header .section h1{font-size: 20px;}
+    header .section p{font-size: 13px;}
+    header{height: 50vh;}
+    .his-bot .rig{margin-left: 15px;}
+    .off-items img{width: 190px;}
+    .off-items{height: 300px;margin-bottom: 15px;}
+    #offers .off-cnt{height: fit-content;}
+    #offers{height: fit-content;}
+    #offers .off-cnt .off-bot{padding-top: 30px;}
+    #menu .head {height: 200px;padding-top: 60px;}
+    #menu{height: 270vh;}
+    .menu-c{align-items: center;}
+    #times{height: 90vh;}
+    #gall h2{font-size: 30px;}
+    .g-cont img{width: 290px;height: 190px;}
+    #gall{height: 155vh;}
+    .f-c-rig{margin-left: 50px;}
+    .f-c-lif{margin: 0 0 0 10px;}
+    #form{height: 110vh;}
+    .work{margin-bottom: 60px;}
+    footer p{font-size: 13px;}
+} 
